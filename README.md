@@ -46,7 +46,7 @@ When inventory costs don't tie out to the G/L, finding the cause is usually a ma
 
 1. Clone this repo:
    ```sh
-   git clone https://github.com/GmsoftLtd/bc-ValueEntryGL-Audit.git
+   git clone https://github.com/grigoriosmavrogeorgis/bc-ValueEntryGL-Audit.git
    ```
 2. Open the folder in VS Code with the AL Language extension.
 3. Confirm the object ID range (default 50100-50149) doesn't conflict with your tenant.
@@ -54,7 +54,7 @@ When inventory costs don't tie out to the G/L, finding the cause is usually a ma
 
 ### From a packaged .app
 
-Releases (when available) on the [Releases page](https://github.com/GmsoftLtd/bc-ValueEntryGL-Audit/releases).
+Releases (when available) on the [Releases page](https://github.com/grigoriosmavrogeorgis/bc-ValueEntryGL-Audit/releases).
 
 ## Usage
 
@@ -72,9 +72,9 @@ Releases (when available) on the [Releases page](https://github.com/GmsoftLtd/bc
 
 A set of free, open-source Business Central extensions:
 
-- [bc-safety-stock](https://github.com/GmsoftLtd/bc-safety-stock) — Z-score **safety stock** calculator (how much buffer to hold)
-- [bc-eoq-calculator](https://github.com/GmsoftLtd/bc-eoq-calculator) — Wilson **EOQ** calculator (how much to order)
-- [bc-reorder-point](https://github.com/GmsoftLtd/bc-reorder-point) — **reorder point** calculator (when to order)
+- [bc-safety-stock](https://github.com/grigoriosmavrogeorgis/bc-safety-stock) — Z-score **safety stock** calculator (how much buffer to hold)
+- [bc-eoq-calculator](https://github.com/grigoriosmavrogeorgis/bc-eoq-calculator) — Wilson **EOQ** calculator (how much to order)
+- [bc-reorder-point](https://github.com/grigoriosmavrogeorgis/bc-reorder-point) — **reorder point** calculator (when to order)
 - **bc-ValueEntryGL-Audit** — inventory-to-G/L **audit** (you are here)
 
 ## License
